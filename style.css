@@ -34,5 +34,14 @@ body {
 }
 
 .apresentacao__habilidades__lista__skill {
-    border: 2px solid #A27B5C;
+    border: 3px solid #A27B5C;
+    padding: 2% 3% 2% 3%;
+
+}
+
+@media screen and (max-width:500px) {
+    .apresentacao__habilidades__lista {
+        flex-direction: column;
+        gap: 10px;
+    }
 }
