@@ -33,15 +33,45 @@ body {
     padding: 5% 15% 0% 15%;
 }
 
-.apresentacao__habilidades__lista__skill {
+.apresentacao__habilidades__lista__skill__1 {
     border: 3px solid #A27B5C;
-    padding: 2% 3% 2% 3%;
-
+    padding: 2% 6.2% 2% 6.2%;
 }
 
-@media screen and (max-width:500px) {
+.apresentacao__habilidades__lista__skill__2 {
+    border: 3px solid #A27B5C;
+    padding: 2% 3% 2% 3%;
+}
+
+.apresentacao__habilidades__lista__skill__3 {
+    border: 3px solid #A27B5C;
+    padding: 2% 4.1% 2% 4.1%;
+}
+
+.apresentacao__habilidades__lista__skill__4 {
+    border: 3px solid #A27B5C;
+    padding: 2% 4.6% 2% 4.6%;
+}
+
+.apresentacao__habilidades__lista__skill__5 {
+    border: 3px solid #A27B5C;
+    padding: 2% 5.2% 2% 5.2%;
+}
+
+.apresentacao__habilidades__lista__skill__6 {
+    border: 3px solid #A27B5C;
+    padding: 2% 4.6% 2% 4.6%;
+}
+
+.cor__hover:hover {
+    background-color: #233D4D;
+}
+
+@media screen and (max-width:600px) {
     .apresentacao__habilidades__lista {
         flex-direction: column;
         gap: 10px;
+        text-align: center;
     }
 }
+
