@@ -8,15 +8,27 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <header>
-            <h1>
-                
-            </h1>
-            <nav>
-                
+        <header class="cabecalho">
+            <section class="cabecalho__conteudo">
+                <img class="cabecalho__imagem" src="./assets/Imagem.jpg" alt="Foto de Nahum Carpio">
+                <div class="cabecalho__nome_e_frase">
+                    <h1 class="cabecalho__titulo">
+                        Nahum Carpio
+                    </h1>
+                    <p class="cabecalho__frase">
+                        Conhecimento me dá direção. Disciplina me faz chegar
+                    </p>
+                </div>
+            </section>
+            <nav class="cabecalho__navegacao">
+                <a href="#sobre" class="cabecalho__navegacao__link">Sobre mim</a>
+                <a href="#habilidades" class="cabecalho__navegacao__link">Habilidades</a>
+                <a href="#projetos" class="cabecalho__navegacao__link">Projetos</a>
+                <a href="#redes" class="cabecalho__navegacao__link">Minhas Redes</a>
+                <a href="#contato" class="cabecalho__navegacao__link">Contato</a>
             </nav>
         </header>
-        <main class="apresentacao">
+        <main id="sobre" class="apresentacao">
             <section class="apresentacao__sobre__mim">
                 <h1 class="apresentacao__sobre__mim__titulo">
                     Sobre mim
@@ -29,20 +41,20 @@
                     CSS3, e dando inicio aos estudos de SQL.
                 </p>
             </section>
-            <section class="apresentacao__habilidades">
-                <h2 class="apresentacao__habilidades__titulo">
-                    Habililidades
-                </h2>
-                <ul class="apresentacao__habilidades__lista">
-                    <li class="apresentacao__habilidades__lista__skill__1 cor__hover borda">C</li>
-                    <li class="apresentacao__habilidades__lista__skill__2 cor__hover borda">JavaScript</li>
-                    <li class="apresentacao__habilidades__lista__skill__3 cor__hover borda">Html5</li>
-                    <li class="apresentacao__habilidades__lista__skill__4 cor__hover borda">Css3</li>
-                    <li class="apresentacao__habilidades__lista__skill__5 cor__hover borda">Git</li>
-                    <li class="apresentacao__habilidades__lista__skill__6 cor__hover borda">Github</li>
-                </ul>
-            </section>
-            <section class="apresentacao__projetos">
+                <section id="habilidades" class="apresentacao__habilidades">
+                    <h2 class="apresentacao__habilidades__titulo">
+                        Habililidades
+                    </h2>
+                    <ul class="apresentacao__habilidades__lista">
+                        <li class="apresentacao__habilidades__lista__skill__1 cor__hover borda">C</li>
+                        <li class="apresentacao__habilidades__lista__skill__2 cor__hover borda">JavaScript</li>
+                        <li class="apresentacao__habilidades__lista__skill__3 cor__hover borda">Html5</li>
+                        <li class="apresentacao__habilidades__lista__skill__4 cor__hover borda">Css3</li>
+                        <li class="apresentacao__habilidades__lista__skill__5 cor__hover borda">Git</li>
+                        <li class="apresentacao__habilidades__lista__skill__6 cor__hover borda">Github</li>
+                    </ul>
+                </section>
+            <section id="projetos" class="apresentacao__projetos">
                 <h2 class="apresentacao__projetos__titulo">Projetos</h2>
                 <article class="apresentacao__projetos__projeto">
                     <section class="apresentacao__projetos__projeto__conteudo">
@@ -61,7 +73,7 @@
                 </article>
                 <article class="apresentacao__projetos__projeto">
                     <section>
-                        <h3 class="apresentacao__projetos__projeto__subtitulo">Portfolio da Alura</h3>
+                        <h3 class="apresentacao__projetos__projeto__subtitulo segundo">Portfolio da Alura</h3>
                         <p class="apresentacao__projetos__projeto__paragrafo">
                             Projeto desenvolvido durante o curso de "Html e Css" da empresa Alura. Este projeto foi desenvolvido com 
                             Html5 e CSS3, dando como resultado um site responsivo e prático.  
@@ -74,12 +86,27 @@
                     <img class="apresentacao__projetos__imagem" src="./assets/Projeto_2.JPG" alt="imagem do layout de um site">
                 </article>
             </section>
-            <aside>
-                <h3>Eu sou outra coisa</h3>
+            <aside id="redes" class="apresentacao__extras">
+                <h2 class="apresentacao__extras__titulo">
+                    Minhas redes
+                </h2>
+                <div class="apresentacao__extras__redes">
+                    <a href="https://github.com/nahumvrz" class="apresentacao__extras__redes__rede cor__hover">Github</a>
+                    <a href="https://linkedin.com/in/nahum-carpio" class="apresentacao__extras__redes__rede cor__hover">LinkedIn</a>
+                    <a href="https://instagram.com/nahumvrz" class="apresentacao__extras__redes__rede cor__hover">Instagram</a>
+                </div>
             </aside>
         </main>
-        <footer>
-
-        </footer>
+            <footer id="contato" class="rodape">
+                <p class="rodape__titulo">
+                    Contato
+                </p>
+                <p>
+                    <strong>Email:</strong> nahumcarpio852@gmail.com
+                </p>
+                <p class="rodape__direitos">
+                    <br> <br> <br> © 2026 Nahum Carpio
+                </p>
+            </footer>
     </body>
 </html>

@@ -1,7 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Fjalla+One&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap');
-/* html {
+
+html {
   scroll-behavior: smooth;
-} */
+}
 
 * {
     margin: 0%;
@@ -9,13 +10,83 @@
 }
 
 body {
-    height: 100vh;
     box-sizing: border-box;
     background-color: #2C3639;
     color: #DCD7C9;
 }
 
+.cabecalho {
+    background-color: #233D4D;
+}
+
+.cabecalho__imagem {
+    width: 20%;
+    border-radius: 50%;
+}
+
+.cabecalho__conteudo {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 2% 0% 0% 0%;
+    margin: 0% 23% 0% 0%;
+}
+
+.cabecalho__titulo {
+    text-align: center;
+    font-size: 80px;
+    font-family: "Fjalla One", sans-serif;
+}
+
+.cabecalho__frase {
+    font-size: 20px;
+    font-family: "Libre Baskerville", serif;
+
+}
+
+.cabecalho__navegacao {
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 1% 10% 0% 14%;
+}
+
+.cabecalho__navegacao__link {
+    color: #A27B5C;
+    font-size: 25px;
+    font-family: "Fjalla One", sans-serif;
+    text-decoration: none;
+}
+
+@media screen and (max-width:700px) {
+    .cabecalho {
+        margin: 0% 0% 0% 5%;
+        background-color: #2C3639;
+    }
+    .cabecalho__imagem {
+        border-radius: 8%;
+        width: 60%;
+        margin: 0% 0% 0% 5%;
+    }
+    .cabecalho__titulo {
+        margin: 5% 0% 5% 15%;
+        font-size: 50px;
+    }
+    .cabecalho__frase {
+        font-size: 13px;
+        margin: 5% 0% 5% 15% ;
+    }
+    .cabecalho__navegacao {
+    margin: 10% 8% 0% 0%;
+        
+    }
+    .cabecalho__navegacao__link {
+        font-size: 15px;
+    }
+}
+
 .apresentacao__sobre__mim {
+    padding: 8% 0% 0% 0%;
     display: flex;
     flex-direction: column;
     text-align: center;
@@ -35,6 +106,7 @@ body {
 
 .apresentacao__habilidades__titulo {
     text-align: center;
+    margin: 7% 0% 0% 0%;
     padding: 5% 0% 0% 0%;
     font-family: "Fjalla One", sans-serif;
     font-size: 30px;
@@ -103,7 +175,8 @@ body {
 
 .apresentacao__projetos__titulo {
     text-align: center;
-    margin: 5% 0% -1% 0%;
+    margin: 7% 0% 0% 0%;
+    padding: 5% 0% 0% 0%;
     font-family: "Fjalla One", sans-serif;
     font-size: 30px;
 
@@ -118,6 +191,10 @@ body {
 .apresentacao__projetos__projeto__subtitulo {
     font-family:"Fjalla One", sans-serif;
     padding: 0% 0% 2% 10%;
+}
+
+.segundo {
+    padding: 0% 0% 2% 19%;
 }
 
 .apresentacao__projetos__projeto__paragrafo {
@@ -150,6 +227,9 @@ body {
     .apresentacao__projetos {
         padding: 0% 10% 0% 0%;
     }
+    .apresentacao__projetos__titulo {
+        padding: 0% 0% 0% 13%;
+    }
     .apresentacao__projetos__projeto {
         flex-direction: column;
         gap: 10px;
@@ -167,4 +247,46 @@ body {
         border-radius: 15px;
         align-content: center;
     }
+}
+
+.apresentacao__extras {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: 7% 0% 0% 0%;
+}
+
+.apresentacao__extras__titulo {
+    padding: 5% 0% 3% 0%;;
+    font-family: "Fjalla One", sans-serif;
+    font-size: 30px;
+}
+
+.apresentacao__extras__redes {
+    display: flex;
+    justify-content: space-evenly;
+    font-family: "Libre Baskerville", serif;
+}
+
+.apresentacao__extras__redes__rede {
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 7px;
+    border: 3px solid #A27B5C;
+    padding: 2% 4%;
+}
+
+.rodape {
+    margin: 10% 0% 0% 0%;
+    background-color: #A27B5C;
+    text-align: center;
+}
+
+.rodape__titulo {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.rodape__direitos {
+    padding: 0% 0% 3% 0%;
 }
